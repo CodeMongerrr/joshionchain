@@ -17,7 +17,7 @@ import { breadcrumbSchema, jsonLd, pageMeta, personSchema } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "Resume",
   description:
-    "Resume of Aditya Joshi, forward deployed founding engineer. BatteryFlow, BharatTruck, Gusto Development and Nethermind, both Zcash Zebra v6.2.2 security fixes, MEV Shield, and skills across distributed systems, AI engineering and Web3 security.",
+    "Resume of Aditya Joshi, founding engineer. BatteryFlow, BharatTruck, Gusto Development and Nethermind, both Zcash Zebra v6.2.2 security fixes, MEV Shield, and skills across distributed systems, AI engineering and Web3 security.",
   path: "/resume",
 });
 

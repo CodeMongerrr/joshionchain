@@ -38,18 +38,18 @@ export const systems: System[] = [
     name: "BatteryFlow",
     domain: "EV fleet platform",
     period: "Jun 2026 to present",
-    context: "Founding Engineer (Forward Deployed)",
+    context: "Founding Engineer",
     summary:
-      "An EV fleet platform. I work there as a forward deployed founding engineer and own the fleet operator experience end to end, from onboarding and partner integrations to live monitoring and reporting.",
+      "An EV fleet platform. I work there as a founding engineer and own the fleet operator experience end to end, from onboarding and partner integrations to live monitoring and reporting.",
     body: [
-      "BatteryFlow runs an EV fleet telematics platform for fleet operators. I joined as a forward deployed founding engineer, and I own the fleet operator experience end to end, from onboarding and partner integrations through live monitoring to the reports operators work from.",
+      "BatteryFlow runs an EV fleet telematics platform for fleet operators. I joined as a founding engineer, and I own the fleet operator experience end to end, from onboarding and partner integrations through live monitoring to the reports operators work from.",
       "Day to day that is backend services, streaming data pipelines, the data quality that fleet alerting depends on, and the delivery path around all of it, from schema and API design through CI, deployment and production support.",
       "Project-level detail from this role is not published. What is here is the role and the technologies, in general terms.",
     ],
     tags: ["TypeScript", "Kafka", "Redis", "PostgreSQL", "BigQuery", "Apollo GraphQL", "Kubernetes", "GCP"],
-    seoTitle: "BatteryFlow \u00b7 forward deployed founding engineer",
+    seoTitle: "BatteryFlow \u00b7 founding engineer",
     seoDescription:
-      "Aditya Joshi, forward deployed founding engineer at BatteryFlow, an EV fleet platform. Backend services, streaming data pipelines, partner integrations and live monitoring, in TypeScript, Kafka, Redis, PostgreSQL and GCP.",
+      "Aditya Joshi, founding engineer at BatteryFlow, an EV fleet platform. Backend services, streaming data pipelines, partner integrations and live monitoring, in TypeScript, Kafka, Redis, PostgreSQL and GCP.",
   },
   {
     slug: "bharattruck",
