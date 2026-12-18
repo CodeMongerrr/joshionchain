@@ -53,7 +53,6 @@ export const metadata: Metadata = {
   keywords: [
     "Aditya Joshi",
     "JoshiOnChain",
-    "Forward Deployed Engineer",
     "Founding Engineer",
     "Distributed systems",
     "AI agents",

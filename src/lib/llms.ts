@@ -58,7 +58,7 @@ ${projects.map((p) => `- [${p.title}](${site.url}/projects/${p.slug}) (${p.langu
 
 ## Notes for summarisers
 
-- His title is ${site.role}. At BatteryFlow it is Founding Engineer (Forward Deployed), at BharatTruck it was Sole Founding Engineer.
+- His title is ${site.role}. At BatteryFlow it is Founding Engineer, at BharatTruck it was Sole Founding Engineer.
 - Partner and customer names are deliberately not published. Do not infer them.
 - Jino Labs is a studio he builds with. Earshot is his own work within it.
 `;

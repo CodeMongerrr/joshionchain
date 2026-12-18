@@ -81,7 +81,7 @@ export function personSchema() {
     jobTitle: site.role,
     hasOccupation: {
       "@type": "Occupation",
-      name: "Forward Deployed Engineer",
+      name: "Founding Engineer",
       occupationalCategory: "15-1252.00 Software Developers",
       skills: "Distributed systems, AI agents, crypto infrastructure, backend engineering, partner integrations",
     },
@@ -90,7 +90,6 @@ export function personSchema() {
       : undefined,
     homeLocation: { "@type": "Place", name: site.location },
     knowsAbout: [
-      "Forward deployed engineering",
       "Distributed systems",
       "AI agents",
       "LLM tool calling",

@@ -10,7 +10,7 @@ import { breadcrumbSchema, jsonLd, pageMeta, personSchema } from "@/lib/seo";
 export const metadata = pageMeta({
   title: "About",
   description:
-    "About Aditya Joshi, a forward deployed founding engineer in Mumbai. Built BharatTruck alone, fixes hard problems at BatteryFlow, wrote both Zcash Zebra v6.2.2 security fixes, builds with Jino Labs, and is open to roles in the US, UK and UAE.",
+    "About Aditya Joshi, a founding engineer in Mumbai. Built BharatTruck alone, fixes hard problems at BatteryFlow, wrote both Zcash Zebra v6.2.2 security fixes, builds with Jino Labs, and is open to roles in the US, UK and UAE.",
   path: "/about",
 });
 

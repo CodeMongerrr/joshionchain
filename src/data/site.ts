@@ -15,16 +15,16 @@ export const site = {
   /** Canonical origin. Drives sitemap, robots, canonical tags and OG urls. */
   url: "https://www.joshionchain.com",
   domain: "joshionchain.com",
-  role: "Forward Deployed Founding Engineer",
+  role: "Founding Engineer",
   /** Hero, under the name. */
   tagline: "I find what is actually broken in a business and ship the system that fixes it.",
   statusPill: "Open to new roles",
-  title: "Aditya Joshi | Forward Deployed Founding Engineer",
+  title: "Aditya Joshi | Founding Engineer",
   /** The positioning line, split so the second half can render quieter. */
   headline: ["I find what is actually broken", "and ship the fix."],
   /** One sentence a recruiter or an agent can quote verbatim. */
   summary:
-    "Forward deployed founding engineer across logistics, EV fleet telematics and crypto infrastructure. I own the work end to end, from system design and APIs to partner integrations, cloud, security and production support, and I work directly with founders, customers and partners.",
+    "Founding engineer across logistics, EV fleet telematics and crypto infrastructure. I own the work end to end, from system design and APIs to partner integrations, cloud, security and production support, and I work directly with founders, customers and partners.",
   proof: [
     "2 platforms built from scratch",
     "ex-Nethermind",
@@ -33,7 +33,7 @@ export const site = {
   domains: ["Distributed systems", "AI agents", "Crypto infrastructure"],
   availability: "Open to new roles",
   description:
-    "Aditya Joshi (JoshiOnChain) is a forward deployed founding engineer. He finds what is actually broken in a business and ships the system that fixes it, across distributed systems, AI agents and crypto infrastructure. Ex-Nethermind, and the author of both security fixes in Zcash Zebra v6.2.2.",
+    "Aditya Joshi (JoshiOnChain) is a founding engineer. He finds what is actually broken in a business and ships the system that fixes it, across distributed systems, AI agents and crypto infrastructure. Ex-Nethermind, and the author of both security fixes in Zcash Zebra v6.2.2.",
   location: "Mumbai, India",
   credential: "Integrated M.Tech · IIT (ISM) Dhanbad",
   locale: "en_US",
